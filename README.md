@@ -1,4 +1,4 @@
-# DevOps Portfolio Project: Flask App CI/CD with Docker & Jenkins
+# DevOps_Project_01: Flask App CI/CD with Docker & Jenkins
 
 Welcome to my hands-on DevOps project! This repository demonstrates how to build, test, containerize, and deploy a simple Flask application using Jenkins and Docker. The goal is to show end-to-end CI/CD pipeline skills that align with real-world platform engineering and DevOps roles.
 
