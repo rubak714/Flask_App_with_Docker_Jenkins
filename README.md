@@ -5,6 +5,12 @@
 A Docker build can finish even when the app cannot start. This junior DevOps lab
 asks a second question. Can a client reach both the home page and the health endpoint?
 
+## How I would explain it to a 10-year-old
+
+Imagine packing a toy that lights up. Closing the box tells you the toy fits.
+You still need to press its button to see if it works. Docker packs the app,
+and a small test opens the web page to check that it answers.
+
 ## Follow one build
 
 1. Three [Flask tests](tests/test_app.py) check the greeting, the health response and a missing URL.
@@ -61,6 +67,17 @@ Run only code you trust on an agent with Docker access.
 
 The CI badge links to run logs. GitHub Actions tests the shell script. A Jenkins console run still needs separate evidence.
 
+## Proof and what is left
+
+[GitHub Actions ran the container check](https://github.com/rubak714/Flask_App_with_Docker_Jenkins/actions/runs/52510538688).
+It tested both routes on a temporary container. The next step is to run the same
+script from Jenkins and save a cropped console result.
+
+The [original Jenkinsfile](https://github.com/rubak714/Flask_App_with_Docker_Jenkins/blob/6427a60e22e5b7e16849b4ee0f4893f46c118020/Jenkinsfile)
+shows the earlier local deployment exercise. It stopped a named container and
+launched a replacement on port 5000. Read it for comparison. The current pipeline
+keeps other containers running while checking the new image.
+
 ## Personal exercise for Rubaiya
 
 On a practice branch, change the greeting and predict which check fails first.
@@ -70,5 +87,7 @@ results with the commit ID and a short explanation. Crop account details from sc
 ## Project ownership
 
 Rubaiya Kabir Pranti is the sole human project lead, responsible for decisions and analysis.
-The original project credited GPT-4. OpenAI Codex assisted with the lab changes, tests and documentation.
+The original project credited GPT-4. The earlier [NYC Taxi Dashboard](https://github.com/rubak714/nyc-taxi-dashboard)
+README, drafted with Claude, inspired the plain-language explanations and evidence sections here.
+OpenAI Codex assisted with these lab changes, tests and documentation.
 Automated checks and personal demonstrations are listed separately.
