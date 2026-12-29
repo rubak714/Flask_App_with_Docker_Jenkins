@@ -1,1 +1,1 @@
-flask
+-r app/requirements.txt
